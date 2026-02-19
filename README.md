@@ -77,6 +77,20 @@ The world's leading technology company, driving innovation across cloud computin
 
 ## 🛠️ Featured Projects
 
+## ✏️ [InkLayer – Chrome Annotation Extension](https://github.com/yashpreetbathla/InkLayer)
+
+A Chrome Extension (Manifest V3) that overlays a full-page ink canvas on any webpage. Draw, annotate, and save or copy a composited screenshot with your annotations.
+
+**Key Features:**
+
+- Freehand pen with smooth bézier strokes, rectangle, circle, arrow, and eraser
+- Save / Copy — composites page screenshot + annotations into a single PNG
+- Draggable, minimizable floating toolbar with 30-step undo
+- Full keyboard shortcuts (Alt+Shift+A, Ctrl+Z, F/R/C/A/E)
+
+---
+
+
 ## 🧠 [CodEngine - Interactive Online Judge](https://github.com/yashpreetbathla/CodEngine/tree/master)
 
 A modern online judge platform leveraging the CodeChef API to provide a seamless and interactive coding experience.
