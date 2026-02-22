@@ -77,6 +77,19 @@ The world's leading technology company, driving innovation across cloud computin
 
 ## 🛠️ Featured Projects
 
+## 🌉 [mcp-accessibility-bridge – MCP Server for Claude](https://github.com/yashpreetbathla/mcp-accessibility-bridge)
+
+An MCP (Model Context Protocol) server that exposes Chrome's full ARIA accessibility tree to Claude Desktop — generate rock-solid, framework-agnostic test selectors in seconds using natural language.
+
+**Key Features:**
+
+- Connects Claude to a live Chrome tab via Chrome DevTools Protocol (CDP)
+- Generates selectors for Playwright, Selenium, Cypress, and WebdriverIO from natural language
+- 4-tier selector priority engine: test IDs → stable IDs → ARIA role+name → semantic CSS
+- 8 MCP tools: connect, navigate, full AX tree, query, element properties, interactive elements, focused element, disconnect
+
+---
+
 ## ✏️ [InkLayer – Chrome Annotation Extension](https://github.com/yashpreetbathla/InkLayer)
 
 A Chrome Extension (Manifest V3) that overlays a full-page ink canvas on any webpage. Draw, annotate, and save or copy a composited screenshot with your annotations.
