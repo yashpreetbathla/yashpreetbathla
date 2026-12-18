@@ -25,13 +25,15 @@ If you've clicked something in the Managed Postgres console or called its OpenAP
 
 ### [PG X-Ray](https://github.com/yashpreetbathla/pg-xray) · [▶ live demo](https://yashpreetbathla.github.io/pg-xray/)
 
-See what every SQL statement does inside Postgres. A real Postgres compiled to WebAssembly (PGlite) runs in your browser. An animated guided tour shows the 8 KB heap page, each tuple's `xmin`/`xmax`, HOT chains, btree entries, the visibility map, and the exact WAL records each statement writes. No server, no install.
-
 [![PG X-Ray: a HOT update on the heap page](https://raw.githubusercontent.com/yashpreetbathla/pg-xray/main/docs/hot-update.jpg)](https://yashpreetbathla.github.io/pg-xray/)
+
+See what every SQL statement does inside Postgres. A real Postgres compiled to WebAssembly (PGlite) runs in your browser. An animated guided tour shows the 8 KB heap page, each tuple's `xmin`/`xmax`, HOT chains, btree entries, the visibility map, and the exact WAL records each statement writes. No server, no install.
 
 `PostgreSQL` `PGlite (WASM)` `React` `TypeScript` `Framer Motion`
 
 ### [UI Sheet](https://github.com/yashpreetbathla/frontend-interview-prep) · [uisheet.com](https://uisheet.com)
+
+[![UI Sheet home page](assets/uisheet.jpg)](https://uisheet.com)
 
 The Striver's sheet for frontend engineers: 100+ curated questions on HTML/CSS, JavaScript, React and system design. It has Notion-style answers, cheat sheets, progress tracking and company tags.
 
@@ -39,17 +41,23 @@ The Striver's sheet for frontend engineers: 100+ curated questions on HTML/CSS, 
 
 ### [MCP Accessibility Bridge](https://github.com/yashpreetbathla/mcp-accessibility-bridge) · [npm](https://www.npmjs.com/package/mcp-accessibility-bridge)
 
+<a href="https://github.com/yashpreetbathla/mcp-accessibility-bridge"><img src="assets/mcp-accessibility-bridge.png" alt="MCP Accessibility Bridge" width="420"></a>
+
 An MCP server that connects Claude to Chrome via CDP and exposes the full ARIA accessibility tree. Ask in plain English and get production-ready Playwright, Selenium, Cypress and WebdriverIO selectors.
 
 `TypeScript` `Node.js` `Chrome CDP` `MCP` `Playwright`
 
 ### [Cypress MCP](https://github.com/yashpreetbathla/cypress-mcp)
 
+[![Cypress MCP](assets/cypress-mcp.png)](https://github.com/yashpreetbathla/cypress-mcp)
+
 Turns Cypress into tools an AI can use. Claude, Cursor or VS Code can run tests and get structured pass/fail results, read and write specs from natural language, snapshot pages via the accessibility tree, and drive a browser.
 
 `TypeScript` `MCP` `Cypress` `Playwright` `Vitest`
 
 ### [InkLayer](https://github.com/yashpreetbathla/InkLayer)
+
+<a href="https://github.com/yashpreetbathla/InkLayer"><img src="https://github.com/user-attachments/assets/04fa6aaa-b0b5-47db-a3e4-10ed629f5b05" alt="InkLayer annotating a web page"></a>
 
 A Chrome extension (Manifest V3) that overlays an ink canvas on any webpage. Draw freehand, add shapes and arrows, then save or copy a screenshot with your annotations.
 
