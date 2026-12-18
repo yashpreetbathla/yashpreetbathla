@@ -1,179 +1,113 @@
-# 👨‍💻 Yashpreet Bathla
+# Yashpreet Bathla
 
-🌐 [Portfolio](https://yashpreetbathla.github.io/notion-flow-portfolio/)
+**I make databases feel effortless.**
+Senior Software Engineer at **ClickHouse**, building the console and API for Managed Postgres. Based in Bangalore.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&style=flat-square)](https://www.linkedin.com/in/yashpreetbathla/)
-[![GitHub](https://img.shields.io/badge/GitHub-black?logo=github&style=flat-square)](https://github.com/yashpreetbathla)
-[![Gmail](https://img.shields.io/badge/Email-red?logo=gmail&style=flat-square)](mailto:yashpreetbathla@gmail.com)
-
----
-
-## 🧠 About Me
-
-Hi there! I'm **Yashpreet Bathla**, a passionate Full Stack Engineer with a knack for building blazing-fast, beautiful, and scalable user interfaces. I specialize in **React**, **TypeScript**, and **modern UI architecture**.
-
-I love clean code, scalable design systems, and driving meaningful product decisions.
+[Portfolio](https://yashpreetbathla.github.io/notion-flow-portfolio/) · [LinkedIn](https://www.linkedin.com/in/yashpreetbathla/) · [X](https://x.com/yashpreetOnX) · [Email](mailto:yashpreetbathla@gmail.com)
 
 ---
 
-## 📊 Companies
+## Now: ClickHouse · Managed Postgres
 
-### 🏢 Tessell
+If you've clicked something in the Managed Postgres console or called its OpenAPI, there's a good chance I helped build it. I want a database to be fast to start, safe to run, easy to watch, and one click away from analytics.
 
-A cutting-edge technology company focused on revolutionizing the way businesses operate. Our platform empowers organizations to streamline their operations and drive growth through innovative solutions.
-
-- **Tech Stack**: React, TypeScript, Node.js, PostgreSQL
-- **Mission**: To transform business operations through intelligent automation and data-driven insights
-- **Impact**: Helping companies achieve 40%+ efficiency gains through our platform
-
-### 💼 Microsoft
-
-The world's leading technology company, driving innovation across cloud computing, AI, and software development.
-
-- **Tech Stack**: React, Redux, TypeScript, .NET
-- **Mission**: To empower every person and every organization on the planet to achieve more
-- **Impact**: Serving billions of users worldwide with cutting-edge technology solutions
-
-### 🎓 Amazon — _Summer Intern_
-
-📅 May 2022 – Aug 2022
-
-- Designed and implemented notification system for job creation in CVAT
-- Built scalable AWS infrastructure using CDK, SNS, and Lambda functions
-- Integrated Slack and Chime bots for real-time job notifications
-- Contributed to open-source CVAT platform development
+- **RBAC**: fine-grained access across the console and the API
+- **WalShadow**: real-time Postgres → ClickHouse replication
+- **Multicloud**: Managed Postgres on AWS and GCP
+- **Observability**: monitoring, Query Insights, logs and live data-flow views
+- **Onboarding**: sample data and guided setup, from signup to first query
+- **Integrations**: Vercel, plus audit logs, deletion protection and admin tooling
+- **Next up**: Postgres that branches like Git
 
 ---
 
-## 🧰 Tech Stack
+## Projects
 
-**Languages & Frameworks**:  
-`JavaScript` `TypeScript` `HTML5` `CSS3` `React` `Redux` `Tailwind` `Jest` `Cypress` `Node.js`
+### [PG X-Ray](https://github.com/yashpreetbathla/pg-xray) · [▶ live demo](https://yashpreetbathla.github.io/pg-xray/)
 
-**Tooling & APIs**:  
-`REST` `GraphQL` `PostgreSQL` `OpenAPI` `Webpack` `Vite` `Cucumber` `Material UI` `Lighthouse`
+See what every SQL statement does inside Postgres. A real Postgres compiled to WebAssembly (PGlite) runs in your browser. An animated guided tour shows the 8 KB heap page, each tuple's `xmin`/`xmax`, HOT chains, btree entries, the visibility map, and the exact WAL records each statement writes. No server, no install.
+
+[![PG X-Ray: a HOT update on the heap page](https://raw.githubusercontent.com/yashpreetbathla/pg-xray/main/docs/hot-update.jpg)](https://yashpreetbathla.github.io/pg-xray/)
+
+`PostgreSQL` `PGlite (WASM)` `React` `TypeScript` `Framer Motion`
+
+### [UI Sheet](https://github.com/yashpreetbathla/frontend-interview-prep) · [uisheet.com](https://uisheet.com)
+
+The Striver's sheet for frontend engineers: 100+ curated questions on HTML/CSS, JavaScript, React and system design. It has Notion-style answers, cheat sheets, progress tracking and company tags.
+
+`Next.js 15` `TypeScript` `Tailwind CSS` `Framer Motion` `Vercel`
+
+### [MCP Accessibility Bridge](https://github.com/yashpreetbathla/mcp-accessibility-bridge) · [npm](https://www.npmjs.com/package/mcp-accessibility-bridge)
+
+An MCP server that connects Claude to Chrome via CDP and exposes the full ARIA accessibility tree. Ask in plain English and get production-ready Playwright, Selenium, Cypress and WebdriverIO selectors.
+
+`TypeScript` `Node.js` `Chrome CDP` `MCP` `Playwright`
+
+### [Cypress MCP](https://github.com/yashpreetbathla/cypress-mcp)
+
+Turns Cypress into tools an AI can use. Claude, Cursor or VS Code can run tests and get structured pass/fail results, read and write specs from natural language, snapshot pages via the accessibility tree, and drive a browser.
+
+`TypeScript` `MCP` `Cypress` `Playwright` `Vitest`
+
+### [InkLayer](https://github.com/yashpreetbathla/InkLayer)
+
+A Chrome extension (Manifest V3) that overlays an ink canvas on any webpage. Draw freehand, add shapes and arrows, then save or copy a screenshot with your annotations.
+
+`Chrome Extension` `JavaScript` `Canvas API`
 
 ---
 
-## 🏅 Achievements
+## Experience
 
-- 🎤 Speaker at **React Nexus** on SSR, CSR, and Server Components  
-  [Watch Talk](https://www.youtube.com/watch?v=Dyu3h06Sy1A&t=18s&ab_channel=reactify)
-- 🎙️ Delivered talk at **Google DevFest Delhi**:  
-  ["From Client to Server: But Why?"](https://gdg.community.dev/events/details/google-gdg-new-delhi-presents-devfest-new-delhi-2024/cohost-gdg-new-delhi)
-- 🥇 **Superstar Engineer Award** @ Tessell
+| | Role | When |
+|---|---|---|
+| **ClickHouse** | Senior Software Engineer · Managed Postgres | Apr 2026 – now |
+| **Tessell** | Senior Member of Technical Staff | Apr 2023 – Mar 2026 |
+| **Yugabyte** | Software Engineer | Oct 2022 – Apr 2023 |
+| **Microsoft** | Software Engineer | Aug 2021 – Oct 2022 |
+| **Amazon** | SDE Intern · Prime Video X-Ray | Jan 2021 – Jul 2021 |
+| **ShareChat** | SDE Intern | Sep 2020 – Dec 2020 |
+
+<details>
+<summary><b>Highlights</b></summary>
+
+**Tessell**
+- Built a config-driven demo platform from scratch that simulates real database workflows. It cut demo infra cost from $40,000 to $1 a month.
+- Set up UI test infrastructure with Playwright and MCP-generated test flows, covering every critical path in 2 days.
+- Cut initial load time by 40% with CDN offloading, tree-shaking and route-level code splitting.
+- Built a shared NPM library of UI components and utilities, and wrote Cursor AI coding rules for the team.
+
+**Yugabyte**
+- Implemented role-based access control across the YBM Cloud UI, and built a promo-code engine wired into the CMS.
+
+**Microsoft**
+- Rewrote legacy Volume Licensing tools in React + Redux, set up production dashboards, and was on call.
+
+**Amazon**
+- Built sports visualisation for Prime Video X-Ray, and a CVAT job notification system (AWS CDK, SNS, Lambda, Slack/Chime bots).
+
+**ShareChat**
+- Built features for the Jeet11 app and internal CMS tools, serving 100K production users.
+
+</details>
+
+---
+
+## Talks
+
+- 🎤 **React Advanced London**, GitNation
+- 🎤 **React Nexus**: CSR, SSR and Server Components ([watch](https://www.youtube.com/watch?v=Dyu3h06Sy1A&t=18s&ab_channel=reactify))
+- 🎙️ **Google DevFest Delhi 2024**: [From Client to Server: But Why?](https://gdg.community.dev/events/details/google-gdg-new-delhi-presents-devfest-new-delhi-2024/cohost-gdg-new-delhi)
+
+## Awards
+
+- 🏆 **Superstar Engineer Award**, Tessell (2024)
+- 🏅 **Social Geek Award**, Yugabyte (2023)
 - 🧠 **Expert** on Codeforces
-- 🧮 **529/11K+** in Google Kickstart 2020
+- 🧮 **529 / 11K+** in Google Kickstart 2020
 
 ---
 
-## 🌱 Currently Exploring
+## Stack
 
-- Server Components & the latest in React 19
-- Optimizing Lighthouse scores for enterprise apps
-- Open Source contributions in developer tooling
-
----
-
-## 🛠️ Featured Projects
-
-## 🌉 [mcp-accessibility-bridge – MCP Server for Claude](https://github.com/yashpreetbathla/mcp-accessibility-bridge)
-
-An MCP (Model Context Protocol) server that exposes Chrome's full ARIA accessibility tree to Claude Desktop — generate rock-solid, framework-agnostic test selectors in seconds using natural language.
-
-**Key Features:**
-
-- Connects Claude to a live Chrome tab via Chrome DevTools Protocol (CDP)
-- Generates selectors for Playwright, Selenium, Cypress, and WebdriverIO from natural language
-- 4-tier selector priority engine: test IDs → stable IDs → ARIA role+name → semantic CSS
-- 8 MCP tools: connect, navigate, full AX tree, query, element properties, interactive elements, focused element, disconnect
-
----
-
-## ✏️ [InkLayer – Chrome Annotation Extension](https://github.com/yashpreetbathla/InkLayer)
-
-A Chrome Extension (Manifest V3) that overlays a full-page ink canvas on any webpage. Draw, annotate, and save or copy a composited screenshot with your annotations.
-
-**Key Features:**
-
-- Freehand pen with smooth bézier strokes, rectangle, circle, arrow, and eraser
-- Save / Copy — composites page screenshot + annotations into a single PNG
-- Draggable, minimizable floating toolbar with 30-step undo
-- Full keyboard shortcuts (Alt+Shift+A, Ctrl+Z, F/R/C/A/E)
-
----
-
-
-## 🧠 [CodEngine - Interactive Online Judge](https://github.com/yashpreetbathla/CodEngine/tree/master)
-
-A modern online judge platform leveraging the CodeChef API to provide a seamless and interactive coding experience.
-
-**Key Features:**
-
-- Responsive UI and syntax-highlighted code editor
-- Secure authentication via CodeChef
-- Real-time code execution with live output
-- Contest discovery and problem-solving tools
-
----
-
-## 💸 [SplitUp Web – Expense Management App](https://github.com/yashpreetbathla/splitUp-web)
-
-A full-featured expense tracking and bill-splitting app built with React and Redux Toolkit for friends, roommates, or group travelers.
-
-**Key Features:**
-
-- Responsive UI with TailwindCSS and DaisyUI
-- Group creation and profile photo uploads
-- Split expenses with auto-calculated debts
-- Real-time summaries and mobile-friendly design
-
----
-
-## 💰 [SplitUp Backend](https://github.com/yashpreetbathla/splitup)
-
-The backend logic that powers the SplitUp Web App with robust APIs and real-time features.
-
-**Key Features:**
-
-- JWT-based secure authentication
-- Group and user management with admin roles
-- Real-time balance updates and notifications
-- Clean RESTful APIs for expenses and summaries
-
----
-
-## 💼 [DevTinder – Developer Networking App](https://github.com/yashpreetbathla/devTinder)
-
-A real-time networking platform for developers to connect and collaborate based on interests and skills – inspired by Tinder.
-
-**Key Features:**
-
-- Real-time profile swiping and matching
-- Chat and connection via Socket.IO
-- Skill-based filtering and notifications
-- Email alerts and secure user management
-
----
-
-## 🌐 [DevTinder Web](https://github.com/yashpreetbathla/devTinder-web)
-
-The frontend for DevTinder – providing a sleek, interactive interface to explore and connect with developers.
-
-**Key Features:**
-
-- Tinder-style swiping for developers
-- Real-time messaging and filtering
-- Responsive UI with DaisyUI
-- Profile editing and authentication
-
----
-
-## 🤝 Let's Connect
-
-💌 yashpreetbathla@gmail.com  
-🌐 [Portfolio](https://yashpreetbathla.github.io/notion-flow-portfolio/)
-
----
-
-> "Code is read more often than it is written — so make it beautiful." ✨
+`TypeScript` `JavaScript` `React` `Redux` `Next.js` `Node.js` `PostgreSQL` `ClickHouse` `GraphQL` `REST` `OpenAPI` `Tailwind CSS` `Playwright` `Cypress` `Jest` `MCP` `Vite` `AWS` `GCP`
